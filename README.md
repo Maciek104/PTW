@@ -1,51 +1,69 @@
-# Podstawy Technologii Webowych (PTW)
+# 🌐 Podstawy Technologii Webowych
 
-Repozytorium zawiera materiały oraz projekty laboratoryjne realizowane w trakcie kursu **Podstawy technologii webowych**.
+Repozytorium zawiera projekty z laboratoriów kursu **Podstawy Technologii Webowych (PTW)**. Kolejne zadania pokazują pracę z HTML i CSS, interakcje w przeglądarce, API, aplikacje serwerowe oraz różne frameworki.
 
-## 📚 Opis
+## 🏠 Strona główna i demo
 
-W repozytorium znajdują się kolejne laboratoria przedstawiające rozwój umiejętności związanych z tworzeniem aplikacji webowych — od statycznych stron HTML/CSS, przez interaktywność w JavaScript, aż po integrację z zewnętrznymi API.
+Główny [index.html](./index.html) zawiera krótkie opisy laboratoriów, ikony użytych technologii i odnośniki do dostępnych demonstracji. Demo projektu jest opublikowane pod adresem:
 
-## 🧪 Zawartość
+**https://maciek104.github.io/**
 
-### 🔹 LAB-A
+Obecnie jako dostępne na GitHub Pages oznaczone są laboratoria A–D. Pozostałe projekty wymagają dodatkowego procesu budowania, serwera aplikacyjnego lub środowiska Cordova.
 
-LAB‑A to laboratorium poświęcone tworzeniu struktury stron oraz ich stylowaniu z użyciem HTML i CSS. To tutaj powstały pierwsze layouty, typografia i fundamenty wizualne całego projektu.
+## 🧰 Technologie
 
-### 🔹 LAB-B
+<p align="center">
+    <img src="https://skillicons.dev/icons?i=html,css,js,ts,php,symfony,vite,python" />
+</p>
 
-LAB‑B prezentuje interaktywną To‑Do Listę z wieloma funkcjonalnościami opartymi na JavaScript. Znajdziesz tu dynamiczne dodawanie, usuwanie, filtrowanie i zarządzanie zadaniami w czasie rzeczywistym.
+## 🧪 Laboratoria
 
-### 🔹 LAB-C
+### ✈️ LAB-A — strona podróżnicza
 
-LAB‑C pozwala wybrać dowolny fragment mapy Leaflet i przekształcić go w obraz rastrowy za pomocą Canvas. Ten wygenerowany obraz jest następnie cięty na puzzle 4x4, które użytkownik może układać metodą drag & drop.
+Pierwsze ćwiczenie z HTML i CSS. Strona przedstawia popularne miasta, zdjęcia oraz sekcje z tekstem. Dwa arkusze stylów pokazują alternatywne warianty wyglądu.
 
-### 🔹 LAB-D
+### ✅ LAB-B — lista zadań
 
-LAB-D to aplikacja wykorzystująca REST API do pobierania i wyświetlania aktualnej pogody oraz prognozy 5-dniowej dla wybranej miejscowości z użyciem XMLHttpRequest i Fetch API.
+Interaktywna lista To‑Do napisana w JavaScript. Umożliwia dodawanie, wyszukiwanie, edycję i usuwanie zadań oraz zmianę ich terminów. Dane są przechowywane w `localStorage`.
 
-### 🔹 LAB-E
+### 🧩 LAB-C — mapa i puzzle
 
-LAB-E to aplikacja typu SPA stworzona w TypeScript, w której style CSS są dynamicznie przełączane bez przeładowania strony. Projekt wykorzystuje Vite oraz manipulację DOM do zarządzania stanem aplikacji i podpinania arkuszy stylów w czasie rzeczywistym.
+Aplikacja wykorzystuje bibliotekę Leaflet do wyświetlania mapy. Wybrany widok jest rysowany na Canvas, dzielony na 16 puzzli i układany metodą przeciągnij i upuść. Dostępne jest również przejście do bieżącej lokalizacji użytkownika.
 
-## 🚀 Technologie
+### 🌦️ LAB-D — pogoda
 
-- HTML
-- CSS
-- JavaScript
-- TypeScript
+Aplikacja pobiera dane pogodowe dla wskazanego miasta z REST API. Wykorzystuje XMLHttpRequest do pobrania aktualnych warunków oraz Fetch API do pobrania prognozy pięciodniowej.
 
-## 🌐 Demo
+### 🎨 LAB-E — przełącznik stylów
 
-Projekt dostępny jest online (GitHub Pages):  
-https://maciek104.github.io/
+Jednostronicowa aplikacja napisana w TypeScript i przygotowana z użyciem Vite. Pozwala przełączać trzy arkusze CSS bez przeładowywania strony; przyciski i przełącznik stylu są tworzone przez skrypt.
+
+### 🔄 LAB-F — konwerter danych
+
+Formularz PHP konwertuje dane pomiędzy formatami CSV, SSV, TSV, JSON i YAML. Obsługę formatów rozdzielono na enkodery, a wspólna klasa serializer koordynuje konwersję. Ostatnie dane i ustawienia formularza są zapamiętywane w ciasteczkach.
+
+### ⚙️ LAB-G — własny framework PHP
+
+Projekt prezentuje prosty framework zbudowany w architekturze MVC. Zawiera front controller, routing, kontrolery, szablony, autoloading oraz modele obsługujące operacje CRUD dla samochodów i wpisów. Dane są przechowywane w SQLite, a katalog `sql/` zawiera skrypty tworzące tabele.
+
+### 🚗 LAB-H — aplikacja Symfony
+
+Aplikacja do zarządzania samochodami wykorzystująca Symfony, Doctrine ORM, formularze, walidację i szablony Twig. Udostępnia listę rekordów, podgląd szczegółów oraz operacje dodawania, edycji i usuwania.
+
+### 🧑‍💻 LAB-I — aplikacje Express
+
+Laboratorium zawiera dwie aplikacje Node.js: serwer Express renderujący widok EJS z przekazanym imieniem i zarządzanie samochodami z użyciem Express, SQLite, EJS i LESS.
+
+### 🐍 LAB-J — aplikacja Flask
+
+Aplikacja Flask korzystająca z SQLite. Pozwala przeglądać listę samochodów i szczegóły rekordów, a także dodawać, edytować i usuwać dane. Widoki są renderowane z szablonów HTML.
+
+### 🌤️ LAB-K — aplikacja pogodowa Cordova
+
+Aplikacja pogodowa przygotowana w Apache Cordova. Pobiera aktualną pogodę i prognozę pięciodniową z REST API, korzystając z XMLHttpRequest oraz Fetch API. Konfiguracja projektu wymienia platformy Android, przeglądarkę i Electron. Laboratorium jest obecnie oznaczone na stronie głównej jako niedostępne.
 
 ## 👤 Autor
 
-Maciej Stępień  
+**Maciej Stępień**
 
----
-
-## 📌 Uwagi
-
-Repozytorium ma charakter edukacyjny i dokumentuje postęp w nauce technologii webowych w trakcie semestru.
+- GitHub: [@Maciek104](https://github.com/Maciek104)

@@ -1,376 +1,368 @@
 <!DOCTYPE html>
+
 <html lang="pl">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Podstawy Technologii Webowych</title>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Podstawy Technologii Webowych</title>
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-        }
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+            }
 
-        body {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            gap: 12px;
-
-            background-color: whitesmoke;
-            background-image:
-                linear-gradient(to right, lightblue 1px, transparent 1px),
-                linear-gradient(to bottom, lightblue 1px, transparent 1px);
-            background-size: 25px 25px;
-        }
-
-        header {
-            font-weight: bold;
-            background-color: darkslategrey;
-            color: white;
-            padding: 12px;
-            border-radius: 32px;
-            width: 72%;
-            text-align: center;
-            margin-top: 12px;
-        }
-
-        .topic {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            width: 72%;
-            background-color: white;
-            border-radius: 32px;
-            padding: 12px;
-            gap: 8px;
-        }
-
-        .legend {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            width: 72%;
-            background-color: white;
-            border-radius: 32px;
-            padding: 12px;
-            gap: 8px;
-        }
-
-        .site {
-            display: flex;
-            flex-direction: column;
-            align-items: left;
-            justify-content: center;
-            background-color: lightgray;
-            color: black;
-            padding: 1rem;
-            border-radius: 32px;
-            text-align: left;
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-        }
-
-        .site-not-supported {
-            display: flex;
-            flex-direction: column;
-            align-items: left;
-            justify-content: center;
-            background-color: gray;
-            color: black;
-            padding: 1rem;
-            border-radius: 32px;
-            text-align: left;
-        }
-
-        .site-not-supported p {
-            color: whitesmoke;
-        }
-
-        .site:hover {
-            transform: scale(100.3%);
-            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.8);
-        }
-
-        .title {
-            display: flex;
-            flex-direction: row;
-            color: white;
-            text-align: center;
-            border-bottom: 2px solid white;
-            margin-bottom: 12px;
-            align-items: center;
-        }
-
-        h1 {
-            font-family: "Playfair Display", "Arial", sans-serif;
-            font-size: 1.6em;
-        }
-
-        h2 {
-            font-family: "Playfair Display", "Arial", sans-serif;
-            font-size: 1.6em;
-            color: darkslategray;
-            margin-right: auto;
-            margin-left: 8px;
-        }
-
-        h3 {
-            font-family: "Playfair Display", "Arial", sans-serif;
-            font-size: 1.3em;
-            color: white;
-            font-weight: bold;
-            margin-left: 64px;
-            margin-right: auto;
-        }
-
-        p {
-            font-family: "Arial", sans-serif;
-            font-size: 0.92rem;
-            color: darkslategray;
-        }
-
-        a {
-            text-decoration: none;
-            color: inherit;
-        }
-
-        footer {
-            padding: 16px;
-            margin-bottom: 1rem;
-        }
-
-        .supported {
-            width: 32px;
-            background-color: lightgray;
-            border-radius: 8px;
-            color: white;
-            font-weight: bold;
-            font-family: "Segoe UI", "Arial", sans-serif;
-            text-align: center;
-        }
-
-        .not-supported {
-            width: 32px;
-            background-color: gray;
-            color: white;
-            border-radius: 8px;
-            font-weight: bold;
-            font-family: "Segoe UI", "Arial", sans-serif;
-            text-align: center;
-        }
-
-        .legend-row {
-            display: flex;
-            flex-direction: row;
-            gap: 8px;
-            margin-left: 48px;
-            margin-right: auto;
-            align-items: center;
-        }
-
-        .html {
-            width: 32px;
-            text-align: center;
-            background-color: orange;
-            border-radius: 8px;
-            color: white;
-            font-weight: bold;
-            font-family: "Segoe UI", "Arial", sans-serif;
-            text-align: center;
-        }
-
-        .css {
-            width: 32px;
-            text-align: center;
-            background-color: lightblue;
-            border-radius: 8px;
-            color: white;
-            font-weight: bold;
-            font-family: "Segoe UI", "Arial", sans-serif;
-            text-align: center;
-        }
-
-        .js {
-            width: 32px;
-            text-align: center;
-            background-color: yellow;
-            border-radius: 8px;
-            color: black;
-            font-weight: bold;
-            font-family: "Segoe UI", "Arial", sans-serif;
-            text-align: center;
-        }
-
-        .ts {
-            width: 32px;
-            text-align: center;
-            background-color: skyblue;
-            border-radius: 8px;
-            color: black;
-            font-weight: bold;
-            font-family: "Segoe UI", "Arial", sans-serif;
-            text-align: center;
-        }
-
-        .technology-row {
-            display: flex;
-            flex-direction: row;
-            gap: 8px;
-            margin-left: auto;
-            margin-bottom: 4px;
-        }
-
-        @media (max-width: 600px) {
             body {
-                gap: 8px;
-                padding: 8px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                gap: 12px;
+
+                background-color: whitesmoke;
+                background-image:
+                    linear-gradient(to right, lightblue 1px, transparent 1px),
+                    linear-gradient(to bottom, lightblue 1px, transparent 1px);
+                background-size: 25px 25px;
             }
 
             header {
-                width: 95%;
-                font-size: 0.9rem;
-                padding: 10px;
+                font-weight: bold;
+                background-color: darkslategrey;
+                color: white;
+                padding: 12px;
+                border-radius: 32px;
+                width: 72%;
+                text-align: center;
+                margin-top: 12px;
             }
 
             .topic {
-                width: 95%;
-                padding: 10px;
-                gap: 6px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                width: 72%;
+                background-color: white;
+                border-radius: 32px;
+                padding: 12px;
+                gap: 8px;
             }
 
             .legend {
-                width: 95%;
-                padding: 10px;
-                gap: 6px;
-            }
-
-            .legend-row {
-                margin-left: 12px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                width: 72%;
+                background-color: white;
+                border-radius: 32px;
+                padding: 12px;
+                gap: 8px;
             }
 
             .site {
-                padding: 0.8rem;
-                border-radius: 20px;
+                display: flex;
+                flex-direction: column;
+                align-items: left;
+                justify-content: center;
+                background-color: lightgray;
+                color: black;
+                padding: 1rem;
+                border-radius: 32px;
+                text-align: left;
+                transition: transform 0.3s ease, box-shadow 0.3s ease;
+            }
+
+            .site-not-supported {
+                display: flex;
+                flex-direction: column;
+                align-items: left;
+                justify-content: center;
+                background-color: gray;
+                color: black;
+                padding: 1rem;
+                border-radius: 32px;
+                text-align: left;
+            }
+
+            .site-not-supported p {
+                color: whitesmoke;
+            }
+
+            .site:hover {
+                transform: scale(101%);
+                box-shadow: 0 0 15px rgba(0, 0, 0, 0.8);
+            }
+
+            .title {
+                display: flex;
+                flex-direction: row;
+                color: white;
+                text-align: center;
+                border-bottom: 2px solid white;
+                margin-bottom: 12px;
+                align-items: center;
             }
 
             h1 {
-                font-size: 1.2em;
+                font-family: "Playfair Display", "Arial", sans-serif;
+                font-size: 1.6em;
+            }
+
+            h2 {
+                font-family: "Playfair Display", "Arial", sans-serif;
+                font-size: 1.6em;
+                color: darkslategray;
+                margin-right: auto;
+                margin-left: 8px;
             }
 
             h3 {
-                font-size: 1.1em;
+                font-family: "Playfair Display", "Arial", sans-serif;
+                font-size: 1.3em;
+                color: white;
+                font-weight: bold;
+                margin-left: 12px;
+                margin-right: 12px;
             }
 
             p {
-                font-size: 0.8rem;
+                font-family: "Arial", sans-serif;
+                font-size: 0.92rem;
+                color: darkslategray;
             }
-        }
-    </style>
-</head>
-<body>
-<header>
-    <h1>PODSTAWY TECHNOLOGII WEBOWYCH</h1>
-</header>
 
-<section class="topic">
-    <a href="lab-a/index.html">
-        <div class="site">
-            <div class="title">
-                <h3>~ LAB-A ~</h3>
-                <div class="technology-row">
-                    <div class="html">&lt/&gt</div>
-                    <div class="css">#</div>
-                </div>
-            </div>
-            <p>LAB‑A to laboratorium poświęcone tworzeniu struktury stron oraz ich stylowaniu z użyciem HTML i CSS. To tutaj powstały pierwsze layouty, typografia i fundamenty wizualne całego projektu.</p>
-        </div>
-    </a>
-    <a href="lab-b/index.html">
-        <div class="site">
-            <div class="title">
-                <h3>~ LAB-B ~</h3>
-                <div class="technology-row">
-                    <div class="html">&lt/&gt</div>
-                    <div class="css">#</div>
-                    <div class="js">JS</div>
-                </div>
-            </div>
-            <p>LAB‑B prezentuje interaktywną To‑Do Listę z wieloma funkcjonalnościami opartymi na JavaScript. Znajdziesz tu dynamiczne dodawanie, usuwanie, filtrowanie i zarządzanie zadaniami w czasie rzeczywistym.</p>
-        </div>
-    </a>
-    <a href="lab-c/index.html">
-        <div class="site">
-            <div class="title">
-                <h3>~ LAB-C ~</h3>
-                <div class="technology-row">
-                    <div class="html">&lt/&gt</div>
-                    <div class="css">#</div>
-                    <div class="js">JS</div>
-                </div>
-            </div>
-            <p>LAB‑C pozwala wybrać dowolny fragment mapy Leaflet i przekształcić go w obraz rastrowy za pomocą Canvas. Ten wygenerowany obraz jest następnie cięty na puzzle 4x4, które użytkownik może układać metodą drag & drop.</p>
-        </div>
-    </a>
-    <a href="lab-d/index.html">
-        <div class="site">
-            <div class="title">
-                <h3>~ LAB-D ~</h3>
-                <div class="technology-row">
-                    <div class="html">&lt/&gt</div>
-                    <div class="css">#</div>
-                    <div class="js">JS</div>
-                </div>
-            </div>
-            <p>LAB-D to aplikacja wykorzystująca REST API do pobierania i wyświetlania aktualnej pogody oraz prognozy 5-dniowej dla wybranej miejscowości z użyciem XMLHttpRequest i Fetch API.</p>
-        </div>
-    </a>
-    <div class="site-not-supported">
-        <div class="title">
-            <h3>~ LAB-E ~</h3>
-            <div class="technology-row">
-                <div class="html">&lt/&gt</div>
-                <div class="css">#</div>
-                <div class="ts">TS</div>
-            </div>
-        </div>
-        <p>LAB-E to aplikacja typu SPA stworzona w TypeScript, w której style CSS są dynamicznie przełączane bez przeładowania strony. Projekt wykorzystuje Vite oraz manipulację DOM do zarządzania stanem aplikacji i podpinania arkuszy stylów w czasie rzeczywistym.</p>
-    </div>
-</section>
+            a {
+                text-decoration: none;
+                color: inherit;
+            }
 
-<section class="legend">
-    <h2>Legenda</h2>
-    <div class="legend-row">
-        <div class="supported"> ~ </div>
-        <p> - Laboratorium wspierane przez GitHub Pages;</p>
-    </div>
-    <div class="legend-row">
-        <div class="not-supported"> ~ </div>
-        <p> - Laboratorium nie wspierane przez GitHub Pages;</p>
-    </div>
-    <div class="legend-row">
-        <div class="html">&lt/&gt</div>
-        <p> - Laboratorium wykorzystuje HTML;</p>
-    </div>
-    <div class="legend-row">
-        <div class="css">#</div>
-        <p> - Laboratorium wykorzystuje CSS;</p>
-    </div>
-    <div class="legend-row">
-        <div class="js">JS</div>
-        <p> - Laboratorium wykorzystuje JavaScript;</p>
-    </div>
-    <div class="legend-row">
-        <div class="ts">TS</div>
-        <p> - Laboratorium wykorzystuje TypeScript.</p>
-    </div>
-</section>
+            footer {
+                padding: 16px;
+                margin-bottom: 1rem;
+            }
 
-<footer class="topic">
-    <p><strong>&copy Maciej Stępień</strong></p>
-</footer>
-</body>
+            .supported {
+                width: 32px;
+                background-color: lightgray;
+                border-radius: 8px;
+                color: white;
+                font-weight: bold;
+                font-family: "Segoe UI", "Arial", sans-serif;
+                text-align: center;
+            }
 
+            .not-supported {
+                width: 32px;
+                background-color: gray;
+                color: white;
+                border-radius: 8px;
+                font-weight: bold;
+                font-family: "Segoe UI", "Arial", sans-serif;
+                text-align: center;
+            }
+
+            .legend-row {
+                display: flex;
+                flex-direction: row;
+                gap: 8px;
+                margin-left: 48px;
+                margin-right: auto;
+                align-items: center;
+            }
+
+            .technology-row {
+                display: flex;
+                flex-direction: row;
+                justify-content: flex-end;
+                gap: 8px;
+                width: auto;
+                margin-left: auto;
+                margin-bottom: 4px;
+            }
+
+            .technology-row img {
+                width: auto;
+                height: 24px;
+            }
+
+            @media (max-width: 600px) {
+                body {
+                    gap: 8px;
+                    padding: 8px;
+                }
+
+                header {
+                    width: 95%;
+                    font-size: 0.9rem;
+                    padding: 10px;
+                }
+
+                .topic {
+                    width: 95%;
+                    padding: 10px;
+                    gap: 6px;
+                }
+
+                .legend {
+                    width: 95%;
+                    padding: 10px;
+                    gap: 6px;
+                }
+
+                .legend-row {
+                    margin-left: 12px;
+                }
+
+                .site {
+                    padding: 0.8rem;
+                    border-radius: 20px;
+                }
+
+                h1 {
+                    font-size: 1.2em;
+                }
+
+                h3 {
+                    font-size: 1.1em;
+                }
+
+                p {
+                    font-size: 0.8rem;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1>PODSTAWY TECHNOLOGII WEBOWYCH</h1>
+        </header>
+
+        <section class="topic">
+            <a href="lab-a/index.html">
+                <div class="site">
+                    <div class="title">
+                        <h3>~ LAB-A ~</h3>
+                        <div class="technology-row">
+                            <img src="https://skillicons.dev/icons?i=html,css" />
+                        </div>
+                    </div>
+                    <p>LAB‑A to laboratorium poświęcone tworzeniu struktury stron oraz ich stylowaniu z użyciem HTML i CSS. Strona podróżnicza prezentuje popularne miasta, zdjęcia oraz sekcje z opisami. Dwa arkusze CSS pozwalają porównać alternatywne warianty wyglądu.</p>
+                </div>
+            </a>
+            <a href="lab-b/index.html">
+                <div class="site">
+                    <div class="title">
+                        <h3>~ LAB-B ~</h3>
+                        <div class="technology-row">
+                            <img src="https://skillicons.dev/icons?i=html,css,js" />
+                        </div>
+                    </div>
+                    <p>LAB‑B prezentuje interaktywną To‑Do Listę z wieloma funkcjonalnościami opartymi na JavaScript. Można dodawać, usuwać i wyszukiwać zadania, a także edytować ich treść oraz terminy bezpośrednio na liście. Dane są zapisywane w localStorage, więc pozostają dostępne po ponownym otwarciu strony.</p>
+                </div>
+            </a>
+            <a href="lab-c/index.html">
+                <div class="site">
+                    <div class="title">
+                        <h3>~ LAB-C ~</h3>
+                        <div class="technology-row">
+                            <img src="https://skillicons.dev/icons?i=html,css,js" />
+                        </div>
+                    </div>
+                    <p>LAB‑C pozwala wybrać fragment mapy Leaflet i przekształcić go w obraz rastrowy za pomocą Canvas. Obraz jest dzielony na 16 elementów, które należy ułożyć na planszy metodą drag &amp; drop. Po poprawnym ułożeniu układanki aplikacja wyświetla powiadomienie; można też przejść do własnej lokalizacji.</p>
+                </div>
+            </a>
+            <a href="lab-d/index.html">
+                <div class="site">
+                    <div class="title">
+                        <h3>~ LAB-D ~</h3>
+                        <div class="technology-row">
+                            <img src="https://skillicons.dev/icons?i=html,css,js" />
+                        </div>
+                    </div>
+                    <p>LAB-D to aplikacja wykorzystująca REST API do pobierania i wyświetlania aktualnej pogody oraz prognozy 5-dniowej dla wybranej miejscowości z użyciem XMLHttpRequest i Fetch API. Wpisz nazwę miasta, aby zobaczyć m.in. temperaturę, odczuwalną temperaturę, wilgotność i opis warunków oraz prognozę z ikonami pogody.</p>
+                </div>
+            </a>
+            <div class="site-not-supported">
+                <div class="title">
+                    <h3>~ LAB-E ~</h3>
+                    <div class="technology-row">
+                        <img src="https://skillicons.dev/icons?i=html,css,ts,vite" />
+                    </div>
+                </div>
+                <p>LAB-E to aplikacja typu SPA stworzona w TypeScript, w której style CSS są dynamicznie przełączane bez przeładowania strony. Projekt wykorzystuje Vite oraz manipulację DOM do podpinania arkuszy stylów w czasie rzeczywistym. Użytkownik może wybrać jeden z trzech wariantów, a przełącznik i przyciski są tworzone przez skrypt.</p>
+            </div>
+            <div class="site-not-supported">
+                <div class="title">
+                    <h3>~ LAB-F ~</h3>
+                    <div class="technology-row">
+                        <img src="https://skillicons.dev/icons?i=html,css,php" />
+                    </div>
+                </div>
+                <p>LAB-F to konwerter danych napisany w PHP. Pozwala przekształcać dane między formatami CSV, SSV, TSV, JSON i YAML, wykorzystując osobne enkodery oraz wspólny serializer. Format wejściowy i wyjściowy wybiera się w formularzu, a ostatni tekst i ustawienia są zapamiętywane w ciasteczkach.</p>
+            </div>
+            <div class="site-not-supported">
+                <div class="title">
+                    <h3>~ LAB-G ~</h3>
+                    <div class="technology-row">
+                        <img src="https://skillicons.dev/icons?i=html,css,php" />
+                    </div>
+                </div>
+                <p>LAB-G prezentuje własny framework PHP oparty na architekturze MVC. Zawiera routing, kontrolery, szablony, autoloading oraz modele obsługujące operacje CRUD dla samochodów i wpisów. Aplikacja pokazuje podział odpowiedzialności między serwisy, modele i widoki oraz wykorzystuje skrypty SQL do przygotowania danych.</p>
+            </div>
+            <div class="site-not-supported">
+                <div class="title">
+                    <h3>~ LAB-H ~</h3>
+                    <div class="technology-row">
+                        <img src="https://skillicons.dev/icons?i=html,css,php,symfony" />
+                    </div>
+                </div>
+                <p>LAB-H to aplikacja CRUD do zarządzania samochodami zbudowana w Symfony. Wykorzystuje Doctrine ORM, formularze i walidację, kontrolery oraz widoki Twig. Użytkownik może przeglądać listę i szczegóły rekordów, dodawać samochody, edytować je oraz usuwać.</p>
+            </div>
+            <div class="site-not-supported">
+                <div class="title">
+                    <h3>~ LAB-I ~</h3>
+                    <div class="technology-row">
+                        <img src="https://skillicons.dev/icons?i=html,css,js" />
+                    </div>
+                </div>
+                <p>LAB-I zawiera dwie aplikacje Node.js: prosty serwer Express z widokami EJS oraz aplikację CRUD do zarządzania samochodami, korzystającą z Express, SQLite i LESS. Pierwsza wyświetla stronę powitalną z parametrem imienia, a druga umożliwia przeglądanie, dodawanie, edycję i usuwanie rekordów.</p>
+            </div>
+            <div class="site-not-supported">
+                <div class="title">
+                    <h3>~ LAB-J ~</h3>
+                    <div class="technology-row">
+                        <img src="https://skillicons.dev/icons?i=html,css,python" />
+                    </div>
+                </div>
+                <p>LAB-J to aplikacja Flask z bazą SQLite do zarządzania samochodami. Udostępnia listę rekordów, widok szczegółów oraz formularze tworzenia i edycji, a także usuwanie wpisów. Dane obejmują producenta, model, rocznik i cenę, a strony są renderowane z szablonów HTML.</p>
+            </div>
+            <div class="site-not-supported">
+                <div class="title">
+                    <h3>~ LAB-K ~</h3>
+                    <div class="technology-row">
+                        <img src="https://skillicons.dev/icons?i=html,css,js" />
+                    </div>
+                </div>
+                <p>LAB-K to aplikacja pogodowa przygotowana w Apache Cordova. Pobiera bieżącą pogodę i prognozę pięciodniową z REST API, korzystając z XMLHttpRequest i Fetch API. Projekt konfiguruje kompilację na platformy Android, przeglądarkę oraz Electron, a wyniki pokazuje wraz z ikonami i opisami pogody.</p>
+            </div>
+        </section>
+
+        <section class="legend">
+            <h2>Legenda</h2>
+            <div class="legend-row">
+                <div class="supported"> ~ </div>
+                <p> - Laboratorium wspierane przez GitHub Pages;</p>
+            </div>
+            <div class="legend-row">
+                <div class="not-supported"> ~ </div>
+                <p> - Laboratorium nie wspierane przez GitHub Pages;</p>
+            </div>
+        </section>
+
+        <footer class="topic">
+            <p><strong>&copy Maciej Stępień</strong></p>
+        </footer>
+    </body>
 </html>
